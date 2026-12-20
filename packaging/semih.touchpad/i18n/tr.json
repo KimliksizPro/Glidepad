@@ -1,0 +1,17 @@
+{
+  "title": "Glidepad",
+  "running": "Gelişmiş kontroller",
+  "edge_controls": "Kenar hareketleri",
+  "hint": "Sol kenar parlaklık, sağ kenar ses",
+  "palm_guard": "Avuç içi koruması",
+  "smooth_scroll": "Akıcı kaydırma",
+  "zoom_enabled": "Ekran yakınlaştırma",
+  "edge_width_mm": "Kenar genişliği",
+  "volume": "Ses",
+  "muted": "Ses kapalı",
+  "brightness": "Parlaklık",
+  "error": "Ayar uygulanamadı",
+  "off": "Standart touchpad etkin",
+  "on": "Etkin",
+  "pointer_speed": "İmleç hassasiyeti"
+}

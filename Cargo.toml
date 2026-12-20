@@ -1,0 +1,14 @@
+[package]
+name = "synaptics-pinch-proxy"
+version = "0.1.0"
+edition = "2024"
+description = "Glidepad touchpad gesture proxy for Synaptics semi-MT hardware"
+repository = "https://github.com/KimliksizPro/Glidepad"
+
+[dependencies]
+anyhow = "1.0.105"
+evdev = "0.13.2"
+nix = { version = "0.32.0", features = ["poll", "user", "ioctl"] }
+serde = { version = "1.0.230", features = ["derive"] }
+signal-hook = "0.4.6"
+toml = "1.2.3"

@@ -1,0 +1,19 @@
+[Unit]
+Description=Synaptics semi-MT pinch proxy
+PartOf=graphical-session.target
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/synaptics-pinch-proxy
+Restart=on-failure
+RestartSec=4
+NoNewPrivileges=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+UMask=0077
+TimeoutStopSec=3
+
+[Install]
+WantedBy=graphical-session.target

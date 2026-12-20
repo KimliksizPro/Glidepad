@@ -1,0 +1,15 @@
+device_name = "SynPS/2 Synaptics TouchPad"
+mode = "virtual-touchpad"
+decision_window_ms = 30
+deadzone_mm = 1.5
+pinch_ratio = 1.8
+pinch_min_mm = 3.2
+adaptive_smoothing = true
+ema_alpha = 0.24
+pinch_gain = 1.0
+edge_controls = true
+palm_guard = true
+smooth_scroll = true
+zoom_enabled = false
+edge_width_mm = 7.0
+pointer_speed = 56

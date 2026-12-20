@@ -1,0 +1,17 @@
+{
+  "title": "Glidepad",
+  "running": "Advanced controls",
+  "edge_controls": "Edge gestures",
+  "hint": "Left for brightness, right for volume",
+  "palm_guard": "Palm rejection",
+  "smooth_scroll": "Smooth scrolling",
+  "zoom_enabled": "Desktop zoom",
+  "edge_width_mm": "Edge width",
+  "volume": "Volume",
+  "muted": "Muted",
+  "brightness": "Brightness",
+  "error": "Could not apply setting",
+  "off": "Standard touchpad active",
+  "on": "Active",
+  "pointer_speed": "Pointer speed"
+}

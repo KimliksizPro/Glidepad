@@ -1,0 +1,2 @@
+SUBSYSTEM=="misc", KERNEL=="uinput", GROUP="input", MODE="0660"
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{name}=="Pinch Proxy Wheel", ENV{ID_INPUT_KEYBOARD}="1", ENV{ID_INPUT_MOUSE}="1"
